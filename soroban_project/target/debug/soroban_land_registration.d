@@ -1,0 +1,1 @@
+C:\Users\swaru\OneDrive\Desktop\Land-Registration-with-Blockchain-master\soroban_project\target\debug\soroban_land_registration.dll: C:\Users\swaru\OneDrive\Desktop\Land-Registration-with-Blockchain-master\soroban_project\src\contract.rs C:\Users\swaru\OneDrive\Desktop\Land-Registration-with-Blockchain-master\soroban_project\src\lib.rs

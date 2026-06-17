@@ -1,0 +1,1 @@
+C:\Users\swaru\OneDrive\Desktop\Land-Registration-with-Blockchain-master\soroban_project\target\wasm32-unknown-unknown\release\libsoroban_land_registration.rlib: C:\Users\swaru\OneDrive\Desktop\Land-Registration-with-Blockchain-master\soroban_project\src\contract.rs C:\Users\swaru\OneDrive\Desktop\Land-Registration-with-Blockchain-master\soroban_project\src\lib.rs
